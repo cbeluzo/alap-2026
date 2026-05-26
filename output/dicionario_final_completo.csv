@@ -1,0 +1,34 @@
+﻿Variable;Label;Values;Conceptual Classification
+CODMUNNASC;Municipality of Birth (IBGE code);IBGE municipality code (string/char in SINASC);Contextual / Geographic
+ano;Year of Birth;Discrete integer range: 2012–2023;Contextual / Geographic
+UF;Federative Unit (state code);Two-letter abbreviation (e.g., SP, RJ, MG);Contextual / Geographic
+IDADEMAE;Mother's Age (years);Integer range: typically 10–60;Maternal Sociodemographic
+ESTCIVMAE;Marital Status;{'1': 'Single', '2': 'Married', '3': 'Widowed', '4': 'Separated/divorced (judicial)', '5': 'Consensual/stable union', '9': 'Unknown'};Maternal Sociodemographic
+ESCMAE;Mother's Education (up to 2009 schema, years of schooling);{'1': 'None', '2': '1–3 years', '3': '4–7 years', '4': '8–11 years', '5': '12+ years', '9': 'Unknown'};Maternal Sociodemographic
+ESCMAE2010;Mother's Education (2010 schema);{'0': 'No schooling', '1': 'Elementary I (1st–4th grade)', '2': 'Elementary II (5th–8th grade)', '3': 'High school', '4': 'Higher education incomplete', '5': 'Higher education complete', '9': 'Unknown'};Maternal Sociodemographic
+RACACORMAE;Mother’s Race/Color (IBGE categories);{'1': 'White', '2': 'Black', '3': 'Yellow', '4': 'Brown', '5': 'Indigenous', '9': 'Unknown'};Maternal Sociodemographic
+CODOCUPMAE;Mother's Occupation (CBO code);Brazilian CBO occupational code (string/char in SINASC);Maternal Sociodemographic
+QTDFILVIVO;Number of Living Children;Integer count: typically 0–15;Maternal Reproductive History
+QTDFILMORT;Fetal losses and abortions (lifetime);Integer count: typically 0–10;Maternal Reproductive History
+QTDGESTANT;Total Previous Pregnancies;Integer count: typically 1–20;Maternal Reproductive History
+QTDPARTNOR;Previous Vaginal Deliveries;Integer count: typically 0–10;Maternal Reproductive History
+QTDPARTCES;Previous Cesarean Deliveries;Integer count: typically 0–10;Maternal Reproductive History
+GESTACAO;Gestational Age (weeks, grouped);{'1': '<22 weeks', '2': '22–27 weeks', '3': '28–31 weeks', '4': '32–36 weeks', '5': '37–41 weeks', '6': '≥42 weeks', '9': 'Unknown'};Prenatal and Delivery Care
+GRAVIDEZ;Type of Pregnancy;{'1': 'Single', '2': 'Twin', '3': 'Triplet or more', '9': 'Unknown'};Prenatal and Delivery Care
+PARTO;Type of Delivery;{'1': 'Vaginal', '2': 'Cesarean', '9': 'Unknown'};Prenatal and Delivery Care
+CONSULTAS;Number of Prenatal Consultations (grouped);{'1': 'None', '2': '1–3', '3': '4–6', '4': '7+', '9': 'Unknown'};Prenatal and Delivery Care
+STTRABPART;Labor induced?;{'1': 'Yes', '2': 'No', '3': 'Not applicable', '9': 'Unknown'};Prenatal and Delivery Care
+STCESPARTO;Cesarean before labor?;{'1': 'Yes', '2': 'No', '3': 'Not applicable', '9': 'Unknown'};Prenatal and Delivery Care
+SEXO;Newborn Sex;{'1': 'Male', '2': 'Female', '0': 'Unknown'};Newborn Characteristics
+APGAR1;Apgar Score at 1 Minute;Integer 0–10 (clinical vitality scale);Newborn Characteristics
+APGAR5;Apgar Score at 5 Minutes;Integer 0–10 (clinical vitality scale);Newborn Characteristics
+APGAR1_BIN;Apgar (1st min) — Binary;{'BAIXO': 'Low (<7)', 'NORMAL': 'Normal (≥7)', 'IGNORADO': 'Not informed'};Newborn Characteristics
+APGAR5_BIN;Apgar (5th min) — Binary;{'BAIXO': 'Low (<7)', 'NORMAL': 'Normal (≥7)', 'IGNORADO': 'Not informed'};Newborn Characteristics
+RACACOR;Newborn Race/Color (IBGE categories);{'1': 'White', '2': 'Black', '3': 'Yellow', '4': 'Brown', '5': 'Indigenous', '9': 'Unknown'};Newborn Characteristics
+PESO;Birth Weight (grams);Continuous range: ~400–6000 grams;Newborn Characteristics
+IDANOMAL;Congenital Anomaly identified;{'1': 'Yes', '2': 'No', '9': 'Unknown'};Newborn Characteristics
+TPAPRESENT;Fetal Presentation;{'1': 'Cephalic', '2': 'Pelvic/podalic', '3': 'Transverse', '9': 'Unknown'};Newborn Characteristics
+DTNASC;Date of Birth;"Date (dd/mm/yyyy) in SINASC; may be stored as integer yyyymmdd in derived DBs";Newborn Characteristics
+risco_baixo_peso;Low Birth Weight Risk (<2500 g);{'0': 'No risk', '1': 'At risk'};Derived Outcome (Target)
+risco_prematuridade;Prematurity Risk (<37 weeks);{'0': 'No risk', '1': 'At risk'};Derived Outcome (Target)
+risco_ambos;Combined Risk (Low Weight and Prematurity);{'0': 'No risk', '1': 'At risk'};Derived Outcome (Target)
